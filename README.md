@@ -1,5 +1,6 @@
 # [PixLab](https://pixlab.io) & [FACEIO](https://faceio.net) Guides, Announcements & Tutorials
-* [PixLab Forensic Mqjor Update - 11 Media Forensics Tools and 5 Guides](https://blog.pixlab.io/2026/12/pixlab-forensic-update-11-media-forensics-tools-and-5-guides)
+* [How to Detect AI-Generated Content in Your Browser with PixLab Forensic](https://dev.to/unqlite_db/how-to-detect-ai-generated-content-in-your-browser-with-pixlab-forensic-2f92)
+* [PixLab Forensic Major Update - 11 Media Forensics Tools and 5 Guides](https://blog.pixlab.io/2026/12/pixlab-forensic-update-11-media-forensics-tools-and-5-guides)
 * [PixLab Annotate 1.8 Major Release - Bring YOLO, COCO and Pascal VOC Export to your Workflow](https://blog.pixlab.io/2026/12/image-annotation-tool-yolo-coco-export-import)
 * [Announcing PixLab Forensic: Free AI Content Detection with EXIF and GPS Photo Analysis](https://blog.pixlab.io/2026/11/announcing-pixlab-forensic-free-ai-content-detection-with-exif-and-gps-photo-analysis)
 * [Introducing the New FACEIO Website: Updated Docs, More Languages, and New Products](https://blog.pixlab.io/2026/10/introducing-the-new-faceio-website-updated-docs-more-languages-and-new-products)
