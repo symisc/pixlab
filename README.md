@@ -1,4 +1,5 @@
 # [PixLab](https://pixlab.io) & [FACEIO](https://faceio.net) Guides, Announcements & Tutorials
+* [How to automate Desktop tasks with Think-Act and verify the results](https://dev.to/unqlite_db/how-to-automate-desktop-tasks-with-think-act-and-verify-the-results-2e1e)
 * [Creative Toolbox - README Screenshots, Code Images and Device Mockups, Made in the Browser](https://dev.to/unqlite_db/readme-screenshots-code-images-and-device-mockups-made-in-the-browser-2jk9)
 * [How to Detect AI-Generated Content in Your Browser with PixLab Forensic](https://dev.to/unqlite_db/how-to-detect-ai-generated-content-in-your-browser-with-pixlab-forensic-2f92)
 * [PixLab Forensic Major Update - 11 Media Forensics Tools and 5 Guides](https://blog.pixlab.io/2026/12/pixlab-forensic-update-11-media-forensics-tools-and-5-guides)
