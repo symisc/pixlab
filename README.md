@@ -1,4 +1,5 @@
 # [PixLab](https://pixlab.io) & [FACEIO](https://faceio.net) Guides, Announcements & Tutorials
+* [PixLab DOCSCAN Update: Improved Scan Accuracy and Unmatched Global Identity Document Coverage Across 200+ Countries](https://blog.pixlab.io/2027/01/pixlab-docscan-update-improved-id-scanning-accuracy-and-unmatched-global-identity-document-coverage-across-200-plus-countries)
 * [How to automate Desktop tasks with Think-Act and verify the results](https://dev.to/unqlite_db/how-to-automate-desktop-tasks-with-think-act-and-verify-the-results-2e1e)
 * [Creative Toolbox - README Screenshots, Code Images and Device Mockups, Made in the Browser](https://dev.to/unqlite_db/readme-screenshots-code-images-and-device-mockups-made-in-the-browser-2jk9)
 * [How to Detect AI-Generated Content in Your Browser with PixLab Forensic](https://dev.to/unqlite_db/how-to-detect-ai-generated-content-in-your-browser-with-pixlab-forensic-2f92)
